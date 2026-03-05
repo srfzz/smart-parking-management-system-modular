@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: smart-parking-management-system
+  datasource:
+    url: jdbc:postgresql://localhost:5432/smart_parking_manager_db
+    username: postgres
+    password: 12345678
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+logging:
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+  file:
+    name: logs/smart-parking.log # This creates a 'logs' folder in your root project
+  logback:
+    rollingpolicy:
+      max-file-size: 10MB # Archive the file after 10MB
+      max-history: 7 # Keep only the last 7 days of logs
+  level:
+    org:
+      springframework:
+        security: DEBUG
