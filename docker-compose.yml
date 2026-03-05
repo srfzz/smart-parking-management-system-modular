@@ -4,7 +4,7 @@ services:
     container_name: smart_parking_manager_db
     restart: always
     ports:
-      - "5432:5432"
+      - "55432:5432"
     environment:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: 12345678

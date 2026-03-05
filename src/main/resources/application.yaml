@@ -2,7 +2,7 @@ spring:
   application:
     name: smart-parking-management-system
   datasource:
-    url: jdbc:postgresql://localhost:5432/smart_parking_manager_db
+    url: jdbc:postgresql://localhost:55432/smart_parking_manager_db
     username: postgres
     password: 12345678
     driver-class-name: org.postgresql.Driver
@@ -26,4 +26,7 @@ logging:
   level:
     org:
       springframework:
+        com:
+          smartparking:
+            smart_parking_management_system: DEBUG
         security: DEBUG
